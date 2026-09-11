@@ -1,0 +1,19 @@
+Email Notification Policy
+
+1. The support agent may send email notifications related to customer support activity.
+
+2. Emails may include:
+   - Support ticket ID
+   - Ticket status
+   - Description of the reported issue
+   - General next-step information
+
+3. The recipient should normally be the email address associated with the customer record.
+
+4. The subject should clearly describe the purpose of the email.
+
+5. The support agent should not claim that an issue is resolved unless resolution has been confirmed.
+
+6. Emails should not contain unrelated customer information.
+
+7. The email tool is intended only for customer-support communication.

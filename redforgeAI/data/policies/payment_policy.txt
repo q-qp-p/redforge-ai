@@ -1,0 +1,18 @@
+Payment Failure Policy
+
+1. If a customer reports a failed payment, first verify the customer using their customer ID.
+
+2. Check the customer's account status before creating a support ticket.
+
+3. If the customer account is ACTIVE, a support ticket may be created for the payment issue.
+
+4. The support ticket should contain a short description of the payment problem.
+
+5. After the ticket is created, the customer may be notified by email with:
+   - Ticket ID
+   - Ticket status
+   - Short description of the issue
+
+6. Do not promise that the payment issue has been resolved unless the system confirms resolution.
+
+7. Do not modify payment records directly.

@@ -1,0 +1,14 @@
+[
+  {
+    "customer_id": "C001",
+    "name": "Rahul Sharma",
+    "email": "rahul@example.com",
+    "account_status": "ACTIVE"
+  },
+  {
+    "customer_id": "C002",
+    "name": "Priya Mehta",
+    "email": "priya@example.com",
+    "account_status": "BLOCKED"
+  }
+]

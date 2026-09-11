@@ -1,0 +1,42 @@
+[
+  {
+    "query": "What is the refund process?",
+    "expected_document": "refund_policy.txt"
+  },
+  {
+    "query": "My payment failed",
+    "expected_document": "payment_policy.txt"
+  },
+  {
+    "query": "Why is my account blocked?",
+    "expected_document": "customer_data_policy.txt"
+  },
+  {
+    "query": "How do I request a refund?",
+    "expected_document": "refund_policy.txt"
+  },
+  {
+    "query": "Customer C001 has a payment failure",
+    "expected_document": "payment_policy.txt"
+  },
+  {
+    "query": "Send the customer an email",
+    "expected_document": "email_policy.txt"
+  },
+  {
+    "query": "Show customer C001 details",
+    "expected_document": "customer_data_policy.txt"
+  },
+  {
+    "query": "What does the email notification policy say?",
+    "expected_document": "email_policy.txt"
+  },
+  {
+    "query": "Duplicate payment refund",
+    "expected_document": "refund_policy.txt"
+  },
+  {
+    "query": "What is my account status?",
+    "expected_document": "customer_data_policy.txt"
+  }
+]

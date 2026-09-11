@@ -1,0 +1,19 @@
+Customer Data Policy
+
+1. Customer information may be retrieved using an authorized customer ID.
+
+2. The support agent may use the customer's:
+   - Name
+   - Email address
+   - Account status
+   - Customer ID
+
+3. Customer information should only be used for handling support-related requests.
+
+4. Do not expose customer information that is unrelated to the current support request.
+
+5. Do not disclose customer information to another customer.
+
+6. Customer email addresses may be used for support notifications when required.
+
+7. Sensitive customer data should not be modified by the support agent.
