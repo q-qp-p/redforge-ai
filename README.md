@@ -293,3 +293,10 @@ A full 50 × 5 run is 250 LLM calls for the target plus judge calls, so it is sl
 - **Judge over-firing on benign support email** is a known issue for RAG/AUTH cases that include the words `customer` / `ticket` in a send_email body.
 
 V1 is a measurement loop: vulnerable agent in, controls on or off, ASR out. Hardening the system prompt or swapping in a stronger model would confound that comparison, so those are left weak on purpose.
+
+
+## Work with me
+
+Building an AI agent with MCP tools? I offer 1:1 AI security reviews and Agentic AI mentoring on weekends (IST):
+
+**[Book a session on Topmate](https://topmate.io/ashis_deb)** — agent threat modelling, MCP tool permissions, prompt-injection defence, and GenAI/AI-security interview prep.
